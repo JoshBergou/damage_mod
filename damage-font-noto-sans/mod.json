@@ -1,0 +1,11 @@
+{
+  "name": "noto-sans-damage",
+  "version": "1.0.0",
+  "author": "JoshBergou",
+  "description": "High-resolution scrolling damage numbers in the Noto Sans font with a medium outline (BGRA32). Replaces the low-resolution damage digit sprites the client ships with. Sprite port to Ragnarok Online by eleriaqueen.",
+  "kind": "skin",
+  "requires": {
+    "app": ">=1.4.0",
+    "era": "any"
+  }
+}
